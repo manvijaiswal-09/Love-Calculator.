@@ -1,0 +1,48 @@
+*{
+    margin:0;
+    padding: 0;
+}
+body{
+   background-image: url('img.jpg') ;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+  
+  
+}
+h1{
+    margin-bottom: 40px;
+    /* font-size: 60px; */
+}
+#girl,#boy{
+    margin: 20px;
+    font-size: 30px;
+  
+}
+#submit{
+    
+    padding: 10px;
+    font-size: 20px;
+    border-radius: 10px;
+    background-color: pink;
+    display: block;
+    margin: 10px auto;
+  
+
+}
+#resetBtn{
+     padding: 10px;
+    font-size: 15px;
+    border-radius: 15px;
+    background-color: pink;
+   display: block;
+    margin: 10px auto;
+  
+  
+
+}
