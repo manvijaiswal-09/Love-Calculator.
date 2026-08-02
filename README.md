@@ -46,7 +46,7 @@ Love-Calculator/
 ## 🔗 Live Demo
 
 **👉 Click here to try the Love Calculator:**  
-https://your-live-demo-link.com
+https://manvijaiswal-09.github.io/Love-Calculator./
 
 ---
 
